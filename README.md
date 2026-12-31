@@ -6,7 +6,10 @@ This is a keychain inspired by the **42 Bobber** motorcycle silhouette.
 
 ## Design
 
-This keychain is designed in [Onshape](https://cad.onshape.com/documents/4db4fe19b89e3525ba6136a2/w/e16677151f392fe88576ae9d/e/fb5fd4bb7c56f240b4cf15f0) and is also available on the [Printables](https://www.printables.com/model/1992132-42-bobber-bike-keychain)
+This keychain is designed in [Onshape](https://cad.onshape.com) and is also available on the [Printables](https://www.printables.com/).
+
+Onshape - https://cad.onshape.com/documents/4db4fe19b89e3525ba6136a2/w/e16677151f392fe88576ae9d/e/fb5fd4bb7c56f240b4cf15f0
+Printables - https://www.printables.com/model/1992132-42-bobber-bike-keychain
 
 ## Overview
 
